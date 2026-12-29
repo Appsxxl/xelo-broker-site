@@ -170,7 +170,7 @@ window.XELO_I18N_ES = {
 "faq.q3":"¿Qué es Xelo Market y tengo que pagar extra por ello?",
 "faq.a3":"Xelo Market está incluido en todos los planes, incluida la prueba. Es un portal inmobiliario construido alrededor del vídeo — cada propiedad tiene un vídeo profesional, texto multilingüe y James IA para las consultas de los compradores. Tus propiedades se publican automáticamente cuando las creas — sin paso de importación adicional.",
 "faq.q4":"¿Cómo funciona la cuota de tiempo de vídeo?",
-"faq.a4":"Cada plan incluye una cuota mensual de segundos de vídeo. Un clip de 6 segundos cuesta 6 segundos de esa cuota — generar o volver a renderizar extrae del mismo grupo. Las cuotas se reinician el día 1 de cada mes; los segundos no utilizados no se acumulan. Trial incluye 72 segundos (12 clips). Starter incluye 384 segundos (~48 clips). Professional incluye 1.152 segundos (~144 clips). Agency no tiene límite.",
+"faq.a4":"Cada plan incluye una cuota mensual de segundos de vídeo. Un clip cuesta su duración en segundos — 6 en trial, 8 en planes de pago. Generar o volver a renderizar extrae del mismo grupo. Las cuotas se reinician el día 1 de cada mes; los segundos no utilizados no se acumulan. Trial incluye 72 segundos (12 clips). Starter incluye 384 segundos (~48 clips). Professional incluye 1.152 segundos (~144 clips). Agency no tiene límite.",
 "faq.q5":"¿Puedo usar Xelo en mi sitio web existente?",
 "faq.a5":"Sí. El widget de inserción te permite añadir un reproductor de vídeo Xelo a cualquier sitio web con una línea de HTML. Tus propiedades ya están en Xelo Market — el widget simplemente las refleja en tu propio sitio. Sin clave API ni backend necesario.",
 /* cta */

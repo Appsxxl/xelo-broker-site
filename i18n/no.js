@@ -170,7 +170,7 @@ window.XELO_I18N_NO = {
 "faq.q3":"Hva er Xelo Market, og må jeg betale ekstra for det?",
 "faq.a3":"Xelo Market er inkludert i alle planer, inkludert prøveplanen. Det er en eiendomsportal bygget rundt video — hver eiendom leveres med profesjonell video, flerspråklig tekst og James AI for kjøperhenvendelser. Eiendommene dine publiseres automatisk når du oppretter dem — ingen ekstra opplastingstrinn.",
 "faq.q4":"Hvordan fungerer videotidkvoten?",
-"faq.a4":"Hver plan inkluderer en månedlig kvote med videosekunder. Et klipp på 6 sekunder koster 6 sekunder fra den kvoten — generering eller gjengivelse trekker fra den samme poolen. Kvotene tilbakestilles den 1. i hver måned; ubrukte sekunder overføres ikke. Trial inkluderer 72 sekunder (12 klipp). Starter inkluderer 384 sekunder (~48 klipp). Professional inkluderer 1.152 sekunder (~144 klipp). Agency har ingen begrensning.",
+"faq.a4":"Hver plan inkluderer en månedlig kvote med videosekunder. Et klipp koster lengden sin i sekunder — 6 i trial, 8 i betalte planer. Generering eller gjengivelse trekker fra den samme poolen. Kvotene tilbakestilles den 1. i hver måned; ubrukte sekunder overføres ikke. Trial inkluderer 72 sekunder (12 klipp). Starter inkluderer 384 sekunder (~48 klipp). Professional inkluderer 1.152 sekunder (~144 klipp). Agency har ingen begrensning.",
 "faq.q5":"Kan jeg bruke Xelo på nettstedet mitt?",
 "faq.a5":"Ja. Integreringswidgeten lar deg legge til en Xelo-videospiller på ethvert nettsted med én HTML-linje. Eiendommene dine bor allerede på Xelo Market — widgeten speiler dem bare på ditt eget nettsted. Ingen API-nøkkel eller backend nødvendig.",
 /* cta */
