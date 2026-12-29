@@ -729,6 +729,7 @@ footer a:hover{color:var(--g)}
         <div class="plan-name" data-i18n="pricing.starter.name">Starter</div>
         <div class="plan-price"><span id="price-starter">€99</span><span id="period-starter" style="font-size:16px;font-weight:400">/mo</span></div>
         <div id="annual-info-starter" style="display:none;font-size:11px;color:rgba(255,255,255,.5);margin:-4px 0 6px" data-i18n="pricing.annualSubline">You pay 10 months</div>
+        <div id="annual-saving-starter" style="display:none;font-size:11px;color:#3fb950;margin:-4px 0 6px"></div>
         <div class="plan-vat" data-i18n="pricing.vat">excl. VAT</div>
         <div class="plan-sub" id="sub-starter" data-i18n="pricing.starter.f1">4 listing videos per month</div>
         <div class="plan-features">
@@ -737,6 +738,9 @@ footer a:hover{color:var(--g)}
           <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.starter.f3">Portal &amp; social posting</span></div>
           <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.starter.f4">Xelo Market listing</span></div>
           <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.starter.f5">James AI assistant</span></div>
+          <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.starter.f6">384 seconds/month · 48 clips of 8 s</span></div>
+          <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.starter.f7">Up to 12 photos per listing</span></div>
+          <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.starter.f8">No watermark</span></div>
         </div>
         <div class="plan-flags" title="English · Dutch · German · French · Spanish · Portuguese · Russian · Chinese · Arabic · Polish · Italian · Norwegian · Swedish">🇬🇧🇳🇱🇩🇪🇫🇷🇪🇸🇵🇹🇷🇺🇨🇳🇸🇦🇵🇱🇮🇹🇳🇴🇸🇪</div>
         <a href="https://app.xelo.media/register" class="plan-btn plan-btn-ghost" data-i18n="pricing.starter.cta">Get Starter</a>
@@ -746,12 +750,15 @@ footer a:hover{color:var(--g)}
         <div class="plan-name" data-i18n="pricing.pro.name">Professional</div>
         <div class="plan-price"><span id="price-professional">€249</span><span id="period-professional" style="font-size:16px;font-weight:400">/mo</span></div>
         <div id="annual-info-professional" style="display:none;font-size:11px;color:rgba(255,255,255,.5);margin:-4px 0 6px" data-i18n="pricing.annualSubline">You pay 10 months</div>
+        <div id="annual-saving-professional" style="display:none;font-size:11px;color:#3fb950;margin:-4px 0 6px"></div>
         <div class="plan-vat" data-i18n="pricing.vat">excl. VAT</div>
         <div class="plan-sub" id="sub-professional" data-i18n="pricing.pro.f1">12 listing videos per month</div>
         <div class="plan-features">
           <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.pro.f1">12 listing videos per month</span></div>
           <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.pro.f2">Everything in Starter</span></div>
           <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.pro.f3">Priority support</span></div>
+          <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.pro.f4">1,152 seconds/month · 144 clips of 8 s</span></div>
+          <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.pro.f5">Up to 20 photos per listing</span></div>
         </div>
         <div class="plan-flags" title="English · Dutch · German · French · Spanish · Portuguese · Russian · Chinese · Arabic · Polish · Italian · Norwegian · Swedish">🇬🇧🇳🇱🇩🇪🇫🇷🇪🇸🇵🇹🇷🇺🇨🇳🇸🇦🇵🇱🇮🇹🇳🇴🇸🇪</div>
         <a href="https://app.xelo.media/register" class="plan-btn plan-btn-gold" data-i18n="pricing.pro.cta">Get Professional</a>
@@ -767,11 +774,12 @@ footer a:hover{color:var(--g)}
           <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.agency.f3">720p quality</span></div>
           <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.agency.f4">Multi-seat access</span></div>
           <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.agency.f5">All languages &amp; formats</span></div>
+          <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.agency.f6">Volume pricing · personal quote on request</span></div>
         </div>
         <a href="mailto:douglashoe@gmail.com?subject=Agency plan enquiry" class="plan-btn plan-btn-gold" id="agency-cta" data-i18n="pricing.agency.cta">Contact us</a>
       </div>
     </div>
-    <div class="credit-note" data-i18n="pricing.note">Limits reset monthly. Re-renders draw from your video seconds. Unused seconds do not roll over. Founding brokers: price locked for 12 months. Prices excl. VAT.</div>
+    <div class="credit-note" data-i18n="pricing.note">Top-up: 60 seconds for €21, valid for 12 months. Limits reset monthly. Unused seconds do not roll over. Free training: 288 seconds added after your first Zoom session — worth €99. Founding brokers: price locked for 12 months. Prices excl. VAT.</div>
   </div>
 </section>
 
@@ -904,14 +912,19 @@ function setBilling(interval) {
   var ps=document.getElementById('price-starter'),pp=document.getElementById('price-professional');
   var pS=document.getElementById('period-starter'),pP=document.getElementById('period-professional');
   var iS=document.getElementById('annual-info-starter'),iP=document.getElementById('annual-info-professional');
+  var savS=document.getElementById('annual-saving-starter'),savP=document.getElementById('annual-saving-professional');
+  var savTpl=t['pricing.annualSaving']||'Save €{amount} · 2 months free';
   if(interval==='annual'){
     if(ps)ps.textContent='€'+(_starterPrice*10);if(pp)pp.textContent='€'+(_proPrice*10);
     if(pS)pS.textContent=yr;if(pP)pP.textContent=yr;
     if(iS)iS.style.display='';if(iP)iP.style.display='';
+    if(savS){savS.textContent=savTpl.replace('{amount}',_starterPrice*2);savS.style.display='';}
+    if(savP){savP.textContent=savTpl.replace('{amount}',_proPrice*2);savP.style.display='';}
   }else{
     if(ps)ps.textContent='€'+_starterPrice;if(pp)pp.textContent='€'+_proPrice;
     if(pS)pS.textContent='/mo';if(pP)pP.textContent='/mo';
     if(iS)iS.style.display='none';if(iP)iP.style.display='none';
+    if(savS)savS.style.display='none';if(savP)savP.style.display='none';
   }
 }
 window._xeloBillingReapply=function(){setBilling(_billingInterval);};
