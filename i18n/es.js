@@ -101,7 +101,7 @@ window.XELO_I18N_ES = {
 "pricing.trial.f1":"1 vídeo de propiedad",
 "pricing.trial.f2":"72 segundos de vídeo",
 "pricing.trial.f8":"Formación en directo gratuita cada semana",
-"pricing.trial.f3":"6 clips de 6 segundos — un recorrido completo de la propiedad",
+"pricing.trial.f3":"12 clips de 6 segundos — un recorrido completo de la propiedad",
 "pricing.trial.f4":"Los 13 idiomas",
 "pricing.trial.f5":"Portal 16:9 + social 9:16",
 "pricing.trial.f6":"Anuncio GRATIS en Xelo Market",
@@ -164,7 +164,7 @@ window.XELO_I18N_ES = {
 "faq.q3":"¿Qué es Xelo Market y tengo que pagar extra por ello?",
 "faq.a3":"Xelo Market está incluido en todos los planes, incluida la prueba. Es un portal inmobiliario construido alrededor del vídeo — cada propiedad tiene un vídeo profesional, texto multilingüe y James IA para las consultas de los compradores. Tus propiedades se publican automáticamente cuando las creas — sin paso de importación adicional.",
 "faq.q4":"¿Cómo funciona la cuota de tiempo de vídeo?",
-"faq.a4":"Cada plan incluye una cuota mensual de segundos de vídeo. Un clip de 6 segundos cuesta 6 segundos de esa cuota — generar o volver a renderizar extrae del mismo grupo. Las cuotas se reinician el día 1 de cada mes; los segundos no utilizados no se acumulan. Trial incluye 72 segundos (6 clips). Starter incluye 384 segundos (~48 clips). Professional incluye 1.152 segundos (~144 clips). Agency no tiene límite.",
+"faq.a4":"Cada plan incluye una cuota mensual de segundos de vídeo. Un clip de 6 segundos cuesta 6 segundos de esa cuota — generar o volver a renderizar extrae del mismo grupo. Las cuotas se reinician el día 1 de cada mes; los segundos no utilizados no se acumulan. Trial incluye 72 segundos (12 clips). Starter incluye 384 segundos (~48 clips). Professional incluye 1.152 segundos (~144 clips). Agency no tiene límite.",
 "faq.q5":"¿Puedo usar Xelo en mi sitio web existente?",
 "faq.a5":"Sí. El widget de inserción te permite añadir un reproductor de vídeo Xelo a cualquier sitio web con una línea de HTML. Tus propiedades ya están en Xelo Market — el widget simplemente las refleja en tu propio sitio. Sin clave API ni backend necesario.",
 /* cta */

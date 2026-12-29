@@ -101,7 +101,7 @@ window.XELO_I18N_DE = {
 "pricing.trial.f1":"1 Objektvideo",
 "pricing.trial.f2":"72 Sekunden Video",
 "pricing.trial.f8":"Kostenlose Live-Schulung jede Woche",
-"pricing.trial.f3":"6 Clips à 6 Sekunden — eine komplette Objekttour",
+"pricing.trial.f3":"12 Clips à 6 Sekunden — eine komplette Objekttour",
 "pricing.trial.f4":"Alle 13 Sprachen",
 "pricing.trial.f5":"16:9 Portal + 9:16 Social",
 "pricing.trial.f6":"KOSTENLOSES Xelo Market Listing",
@@ -164,7 +164,7 @@ window.XELO_I18N_DE = {
 "faq.q3":"Was ist Xelo Market, und muss ich extra dafür bezahlen?",
 "faq.a3":"Xelo Market ist in jedem Plan enthalten, einschließlich Trial. Es ist ein Immobilienportal, das um Video herum gebaut ist — jedes Objekt hat ein professionelles Video, mehrsprachigen Text und James KI für Käuferanfragen. Ihre Objekte werden automatisch veröffentlicht, wenn Sie sie anlegen — kein zusätzlicher Upload-Schritt.",
 "faq.q4":"Wie funktioniert das Videozeitkontingent?",
-"faq.a4":"Jeder Plan enthält ein monatliches Videosekunden-Kontingent. Ein 6-Sekunden-Clip kostet 6 Sekunden aus diesem Kontingent — Generieren oder erneutes Rendern zieht aus demselben Pool. Kontingente werden am 1. jedes Monats zurückgesetzt; ungenutzte Sekunden verfallen. Trial enthält 72 Sekunden (6 Clips). Starter enthält 384 Sekunden (~48 Clips). Professional enthält 1.152 Sekunden (~144 Clips). Agency hat kein Limit.",
+"faq.a4":"Jeder Plan enthält ein monatliches Videosekunden-Kontingent. Ein 6-Sekunden-Clip kostet 6 Sekunden aus diesem Kontingent — Generieren oder erneutes Rendern zieht aus demselben Pool. Kontingente werden am 1. jedes Monats zurückgesetzt; ungenutzte Sekunden verfallen. Trial enthält 72 Sekunden (12 Clips). Starter enthält 384 Sekunden (~48 Clips). Professional enthält 1.152 Sekunden (~144 Clips). Agency hat kein Limit.",
 "faq.q5":"Kann ich Xelo auf meiner bestehenden Website verwenden?",
 "faq.a5":"Ja. Mit dem Einbett-Widget können Sie einen Xelo Video-Player mit einer Zeile HTML zu jeder Website hinzufügen. Ihre Objekte leben bereits auf Xelo Market — das Einbett-Widget spiegelt sie einfach auf Ihrer eigenen Website. Kein API-Schlüssel oder Backend erforderlich.",
 /* cta */

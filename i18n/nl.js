@@ -101,7 +101,7 @@ window.XELO_I18N_NL = {
 "pricing.trial.f1":"1 woningvideo",
 "pricing.trial.f2":"72 seconden video",
 "pricing.trial.f8":"Gratis live training elke week",
-"pricing.trial.f3":"6 clips van 6 seconden — één complete woningtour",
+"pricing.trial.f3":"12 clips van 6 seconden — één complete woningtour",
 "pricing.trial.f4":"Alle 13 talen",
 "pricing.trial.f5":"16:9 portaal + 9:16 social",
 "pricing.trial.f6":"GRATIS Xelo Market listing",
@@ -164,7 +164,7 @@ window.XELO_I18N_NL = {
 "faq.q3":"Wat is Xelo Market en moet ik er extra voor betalen?",
 "faq.a3":"Xelo Market is inbegrepen in elk abonnement, inclusief Trial. Het is een woningportaal gebouwd rond video — elke woning heeft een professionele video, meertalige tekst en James AI voor kopervragen. Je woningen worden automatisch gepubliceerd zodra je ze aanmaakt — geen extra uploadstap.",
 "faq.q4":"Hoe werkt de videotijdlimiet?",
-"faq.a4":"Elk abonnement bevat een maandelijks tegoed aan videoseconden. Eén clip van 6 seconden kost 6 seconden van dat tegoed — genereren of opnieuw renderen put uit dezelfde pool. Tegoeden worden op de 1e van elke maand gereset; ongebruikte seconden worden niet overgedragen. Trial bevat 72 seconden (6 clips). Starter bevat 384 seconden (~48 clips). Professional bevat 1.152 seconden (~144 clips). Agency heeft geen limiet.",
+"faq.a4":"Elk abonnement bevat een maandelijks tegoed aan videoseconden. Eén clip van 6 seconden kost 6 seconden van dat tegoed — genereren of opnieuw renderen put uit dezelfde pool. Tegoeden worden op de 1e van elke maand gereset; ongebruikte seconden worden niet overgedragen. Trial bevat 72 seconden (12 clips). Starter bevat 384 seconden (~48 clips). Professional bevat 1.152 seconden (~144 clips). Agency heeft geen limiet.",
 "faq.q5":"Kan ik Xelo op mijn bestaande website gebruiken?",
 "faq.a5":"Ja. Met de insluitwidget kun je een Xelo videospeler aan elke website toevoegen met één regel HTML. Je woningen leven al op Xelo Market — de insluit weerspiegelt ze gewoon op je eigen site. Geen API-sleutel of backend nodig.",
 /* cta */

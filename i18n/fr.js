@@ -101,7 +101,7 @@ window.XELO_I18N_FR = {
 "pricing.trial.f1":"1 vidéo de bien",
 "pricing.trial.f2":"72 secondes de vidéo",
 "pricing.trial.f8":"Formation en direct gratuite chaque semaine",
-"pricing.trial.f3":"6 clips de 6 secondes — une visite complète du bien",
+"pricing.trial.f3":"12 clips de 6 secondes — une visite complète du bien",
 "pricing.trial.f4":"Les 13 langues",
 "pricing.trial.f5":"Portail 16:9 + social 9:16",
 "pricing.trial.f6":"Listing Xelo Market GRATUIT",
@@ -164,7 +164,7 @@ window.XELO_I18N_FR = {
 "faq.q3":"Qu'est-ce que Xelo Market et dois-je payer en plus ?",
 "faq.a3":"Xelo Market est inclus dans tous les plans, y compris l'essai. C'est un portail immobilier construit autour de la vidéo — chaque bien a une vidéo professionnelle, du texte multilingue et James IA pour les demandes des acheteurs. Vos biens sont publiés automatiquement à leur création — aucune étape d'importation supplémentaire.",
 "faq.q4":"Comment fonctionne le quota de temps vidéo ?",
-"faq.a4":"Chaque plan inclut un crédit mensuel de secondes vidéo. Un clip de 6 secondes coûte 6 secondes de ce crédit — la génération ou le re-rendu puise dans le même pool. Les crédits se réinitialisent le 1er de chaque mois ; les secondes inutilisées ne sont pas reportées. Trial inclut 72 secondes (6 clips). Starter inclut 384 secondes (~48 clips). Professional inclut 1 152 secondes (~144 clips). Agency n'a pas de limite.",
+"faq.a4":"Chaque plan inclut un crédit mensuel de secondes vidéo. Un clip de 6 secondes coûte 6 secondes de ce crédit — la génération ou le re-rendu puise dans le même pool. Les crédits se réinitialisent le 1er de chaque mois ; les secondes inutilisées ne sont pas reportées. Trial inclut 72 secondes (12 clips). Starter inclut 384 secondes (~48 clips). Professional inclut 1 152 secondes (~144 clips). Agency n'a pas de limite.",
 "faq.q5":"Puis-je utiliser Xelo sur mon site web existant ?",
 "faq.a5":"Oui. Le widget d'intégration vous permet d'ajouter un lecteur vidéo Xelo à n'importe quel site web avec une seule ligne HTML. Vos biens vivent déjà sur Xelo Market — le widget les reflète simplement sur votre propre site. Pas de clé API ni de backend nécessaire.",
 /* cta */

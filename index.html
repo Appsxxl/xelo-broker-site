@@ -695,7 +695,7 @@ footer a:hover{color:var(--g)}
         <div class="plan-features">
           <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.trial.f1">1 listing video</span></div>
           <div class="pf trial-seconds-pf"><span class="pf-check">✓</span> <span id="trial-f2" data-i18n="pricing.trial.f2">72 seconds of video</span></div>
-          <div class="pf"><span class="pf-check">✓</span> <span id="trial-f3" data-i18n="pricing.trial.f3">6 clips of 6 seconds — one complete property tour</span></div>
+          <div class="pf"><span class="pf-check">✓</span> <span id="trial-f3" data-i18n="pricing.trial.f3">12 clips of 6 seconds — one complete property tour</span></div>
           <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.trial.f4">All 13 languages</span></div>
           <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.trial.f5">16:9 portal + 9:16 social</span></div>
           <div class="pf"><span class="pf-check">✓</span> <span data-i18n="pricing.trial.f6">FREE Xelo Market listing</span></div>
@@ -831,7 +831,7 @@ footer a:hover{color:var(--g)}
       <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq.q1">How long does it take to get my first video?</span> <span class="faq-arrow">+</span></div><div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a1">Upload your photos and Xelo delivers both the MLS and social video in minutes. No editing, no approvals — it's ready to publish.</div></div></div>
       <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq.q2">Which languages does Xelo support?</span> <span class="faq-arrow">+</span></div><div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a2">13 languages: English, Dutch, German, French, Spanish, Portuguese, Russian, Mandarin, Arabic, Polish, Italian, Norwegian, and Swedish. Xelo writes your property description in all 13 languages automatically. James AI responds in whatever language the buyer writes in — even if it's not on this list.</div></div></div>
       <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq.q3">What is Xelo Market and do I have to pay extra for it?</span> <span class="faq-arrow">+</span></div><div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a3">Xelo Market is included in every plan, including Trial. It's a property portal built around video — every listing comes with a professional video, multilingual copy, and James AI for buyer enquiries. Your listings are published automatically when you create them — no extra upload step.</div></div></div>
-      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq.q4">How does the video time allowance work?</span> <span class="faq-arrow">+</span></div><div class="faq-a"><div class="faq-a-inner faq-allowances-text" data-i18n="faq.a4">Each plan includes a monthly video seconds allowance. One 6-second clip costs 6 seconds from that allowance — generating or re-rendering draws from the same pool. Allowances reset on the 1st of each month; unused seconds do not roll over. Trial includes 72 seconds (6 clips). Starter includes 384 seconds (~48 clips). Professional includes 1,152 seconds (~144 clips). Agency has no cap.</div></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq.q4">How does the video time allowance work?</span> <span class="faq-arrow">+</span></div><div class="faq-a"><div class="faq-a-inner faq-allowances-text" data-i18n="faq.a4">Each plan includes a monthly video seconds allowance. One 6-second clip costs 6 seconds from that allowance — generating or re-rendering draws from the same pool. Allowances reset on the 1st of each month; unused seconds do not roll over. Trial includes 72 seconds (12 clips). Starter includes 384 seconds (~48 clips). Professional includes 1,152 seconds (~144 clips). Agency has no cap.</div></div></div>
       <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span data-i18n="faq.q5">Can I use Xelo on my existing website?</span> <span class="faq-arrow">+</span></div><div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a5">Yes. The embed widget lets you add a Xelo video player to any website with one line of HTML. Your listings already live on Xelo Market — the embed just mirrors them on your own site. No API key or backend needed.</div></div></div>
     </div>
   </div>
@@ -928,7 +928,7 @@ window._xeloBillingReapply=function(){setBilling(_billingInterval);};
     var cta=document.getElementById('agency-cta');if(cta&&data.agency_contact_email)cta.href='mailto:'+data.agency_contact_email+'?subject=Agency plan enquiry';
     var tt=data.training_offer_text;if(tt){document.querySelectorAll('.training-text').forEach(function(el){el.textContent=tt});}
     // Update trial card from KV
-    var trClips=(t.clips_max||6);
+    var trClips=Math.round(t.seconds/6);
     var tsub=document.getElementById('trial-plan-sub');if(tsub)tsub.textContent='Free to start · 1 listing video · '+t.seconds+'s of video';
     var tf2=document.getElementById('trial-f2');if(tf2)tf2.textContent=t.seconds+' seconds of video';
     var tf3=document.getElementById('trial-f3');if(tf3)tf3.textContent=trClips+' clips of 6 seconds — one complete property tour';

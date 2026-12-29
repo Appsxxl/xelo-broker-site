@@ -101,7 +101,7 @@ window.XELO_I18N_PL = {
 "pricing.trial.f1":"1 film o nieruchomości",
 "pricing.trial.f2":"72 sekundy wideo",
 "pricing.trial.f8":"Bezpłatne szkolenie na żywo co tydzień",
-"pricing.trial.f3":"6 klipów po 6 sekund — kompletny spacer po nieruchomości",
+"pricing.trial.f3":"12 klipów po 6 sekund — kompletny spacer po nieruchomości",
 "pricing.trial.f4":"Wszystkie 13 języków",
 "pricing.trial.f5":"Portal 16:9 + social 9:16",
 "pricing.trial.f6":"BEZPŁATNA oferta na Xelo Market",
@@ -164,7 +164,7 @@ window.XELO_I18N_PL = {
 "faq.q3":"Co to jest Xelo Market i czy trzeba za to płacić dodatkowo?",
 "faq.a3":"Xelo Market jest wliczony w każdy plan, w tym próbny. To portal nieruchomości zbudowany wokół wideo — każda nieruchomość ma profesjonalne wideo, tekst wielojęzyczny i James AI do zapytań kupujących. Twoje nieruchomości są automatycznie publikowane podczas tworzenia — bez dodatkowego kroku importu.",
 "faq.q4":"Jak działa limit czasu wideo?",
-"faq.a4":"Każdy plan zawiera miesięczny limit sekund wideo. Jeden klip 6-sekundowy kosztuje 6 sekund z tego limitu — generowanie lub ponowne renderowanie czerpie z tej samej puli. Limity resetują się 1. dnia każdego miesiąca; niewykorzystane sekundy nie są przenoszone. Trial zawiera 72 sekundy (6 klipów). Starter zawiera 384 sekundy (~48 klipy). Professional zawiera 1.152 sekund (~144 klipów). Agency nie ma limitu.",
+"faq.a4":"Każdy plan zawiera miesięczny limit sekund wideo. Jeden klip 6-sekundowy kosztuje 6 sekund z tego limitu — generowanie lub ponowne renderowanie czerpie z tej samej puli. Limity resetują się 1. dnia każdego miesiąca; niewykorzystane sekundy nie są przenoszone. Trial zawiera 72 sekundy (12 klipów). Starter zawiera 384 sekundy (~48 klipy). Professional zawiera 1.152 sekund (~144 klipów). Agency nie ma limitu.",
 "faq.q5":"Czy mogę używać Xelo na mojej istniejącej stronie?",
 "faq.a5":"Tak. Widget osadzania pozwala dodać odtwarzacz wideo Xelo do dowolnej strony za pomocą jednej linii HTML. Twoje nieruchomości już są na Xelo Market — widget tylko je odzwierciedla na Twojej własnej stronie. Bez klucza API ani backendu.",
 /* cta */
