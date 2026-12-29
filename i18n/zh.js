@@ -90,7 +90,7 @@ window.XELO_I18N_ZH = {
 "compare.r2.xelo":"分钟，而非数天","compare.r2.vid":"3–5天","compare.r2.diy":"2–4小时",
 "compare.r4.vid":"额外费用","compare.r4.diy":"手动导出",
 "compare.r8.xelo":"4×（对比无视频）","compare.r8.vid":"4×（对比无视频）","compare.r8.none":"基准",
-"compare.footnote":"Starter €99/月 ÷ 4个房产视频 = €24.75 · Professional €249/月 ÷ 12个房产视频 = €20.75",
+"compare.footnote":"Starter €99/月 ÷ 4个房产视频 = €24.75 · Professional €249/月 ÷ 6个房产视频 = €20.75",
 "compare.foot1":"¹ 询价转化率提升 — 来源：<a href=\"https://pedra.ai/blog/how-to-rank-higher-on-idealista\" target=\"_blank\" rel=\"noopener\" class=\"dl\">idealista</a>门户数据；<a href=\"https://sofabrain.com/learn/real-estate-video-marketing-statistics/\" target=\"_blank\" rel=\"noopener\" class=\"dl\">NAR</a> 2025",
 "compare.method":"摄像师价格范围基于西班牙、荷兰和德国典型的公开自由职业费率。DIY工具价格范围基于主要DIY视频工具的公开定价。",
 /* pricing */
@@ -108,7 +108,7 @@ window.XELO_I18N_ZH = {
 "pricing.trial.f7":"James AI助手",
 "pricing.trial.f9":"与创始人一对一入门指导",
 "pricing.trial.f10":"试用视频带有小型 Xelo 水印。升级后，您的导览将免费重新生成，不含水印。",
-"pricing.trial.earnfree":"一次一对一的在线Zoom课程。之后，您的第一个月自动解锁：4个额外房源 · 192秒视频 · 无水印。",
+"pricing.trial.earnfree":"一次一对一的在线Zoom课程。之后，您的第一个月自动解锁：4个额外房源 · 288秒视频 · 无水印。",
 "pricing.trial.earnsoon":"您的个人Zoom链接将通过电子邮件发送——您的月份在课程结束后自动解锁。","pricing.trial.trainingTitle":"🎓 免费个人培训 — 价值€99","pricing.trial.trainingBtn":"预约我的免费课程 →",
 "pricing.trial.cta":"免费开始",
 "pricing.starter.name":"Starter",
@@ -133,7 +133,7 @@ window.XELO_I18N_ZH = {
 "pricing.agency.f5":"所有语言和格式",
 "pricing.agency.cta":"联系我们",
 "pricing.vat":"不含增值税",
-"pricing.note":"配额每月重置。重新渲染消耗视频秒数。未使用的秒数不累积。创始经纪人：价格锁定12个月。价格不含增值税。",
+"pricing.note":"配额每月重置。重新渲染消耗视频秒数。未使用的秒数不累积。创始经纪人：价格锁定6个月。价格不含增值税。",
 "pricing.billingMonthly":"按月","pricing.billingAnnual":"按年","pricing.annualBadge":"免费2个月","pricing.annualSubline":"支付10个月费用","pricing.yrSuffix":"/年",
 /* buy more */
 "buymore.h2":"无需订阅。",
@@ -154,7 +154,7 @@ window.XELO_I18N_ZH = {
 "buymore.xelo.desc":"每套房产 · 几分钟完成<br>视频、文案、平台和 James 全部包含",
 "buymore.save.pre":"您最多节省",
 "buymore.save.post":"每套房产",
-"buymore.footnote":"配额每月重置。重新渲染消耗视频秒数。未使用的秒数不累积。创始经纪人：价格锁定12个月。价格不含增值税。",
+"buymore.footnote":"配额每月重置。重新渲染消耗视频秒数。未使用的秒数不累积。创始经纪人：价格锁定6个月。价格不含增值税。",
 /* faq */
 "faq.h2":"您需要了解<br>的一切。",
 "faq.q1":"获得第一个视频需要多长时间？",
