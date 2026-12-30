@@ -108,7 +108,7 @@ window.XELO_I18N_PL = {
 "pricing.trial.f7":"Asystent AI James",
 "pricing.trial.f9":"Osobiste wdrożenie z naszym założycielem",
 "pricing.trial.f10":"Filmy próbne mają mały znak wodny Xelo. Po przejściu na wyższy plan Twój spacer jest regenerowany bez znaku wodnego, za darmo.",
-"pricing.trial.earnfree":"Jedna sesja Zoom na żywo, jeden na jeden. Potem Twój pierwszy miesiąc odblokowuje się automatycznie: 4 dodatkowe ogłoszenia · 288 sekundy wideo · bez znaku wodnego.",
+"pricing.trial.earnfree":"Jedna sesja Zoom na żywo, jeden na jeden. Potem Twój pierwszy miesiąc odblokowuje się automatycznie: 4 dodatkowe ogłoszenia · 288 sekundy wideo.",
 "pricing.trial.earnsoon":"Twój osobisty link Zoom przyjdzie e-mailem — Twój miesiąc odblokowuje się automatycznie po sesji.","pricing.trial.trainingTitle":"🎓 Bezpłatne szkolenie osobiste — wartość €99","pricing.trial.trainingBtn":"Zarezerwuj moją bezpłatną sesję →",
 "pricing.trial.cta":"Zacznij za darmo",
 "pricing.starter.name":"Starter",

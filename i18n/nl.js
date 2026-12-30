@@ -108,7 +108,7 @@ window.XELO_I18N_NL = {
 "pricing.trial.f7":"James AI assistent",
 "pricing.trial.f9":"Persoonlijke onboarding met onze oprichter",
 "pricing.trial.f10":"Trialvideo’s hebben een klein Xelo-watermerk. Bij upgrade wordt je tour gratis opnieuw gegenereerd zonder watermerk.",
-"pricing.trial.earnfree":"Een persoonlijke Zoom-sessie, één-op-één. Daarna ontvangt u 288 seconden gratis extra bij uw proefaccount — 4 extra woningen · geen watermerk.",
+"pricing.trial.earnfree":"Een persoonlijke Zoom-sessie, één-op-één. Daarna ontvangt u 288 seconden gratis extra bij uw proefaccount — 4 extra woningen.",
 "pricing.trial.earnsoon":"Uw persoonlijke Zoom-link volgt per e-mail — uw maand wordt automatisch vrijgeschakeld na de sessie.","pricing.trial.trainingTitle":"🎓 Gratis persoonlijke training — ter waarde van €99","pricing.trial.trainingBtn":"Mijn gratis sessie boeken →",
 "pricing.trial.cta":"Gratis starten",
 "pricing.starter.name":"Starter",

@@ -108,7 +108,7 @@ window.XELO_I18N_DE = {
 "pricing.trial.f7":"James KI-Assistent",
 "pricing.trial.f9":"Persönliches Onboarding mit unserem Gründer",
 "pricing.trial.f10":"Trial-Videos tragen ein kleines Xelo-Wasserzeichen. Bei Upgrade wird Ihre Tour kostenlos ohne Wasserzeichen neu gerendert.",
-"pricing.trial.earnfree":"Ein persönliches Zoom-Training, eins zu eins. Anschließend wird Ihr erster Monat automatisch freigeschaltet: 4 Objekte · 288 Sekunden Video · kein Wasserzeichen.",
+"pricing.trial.earnfree":"Ein persönliches Zoom-Training, eins zu eins. Anschließend wird Ihr erster Monat automatisch freigeschaltet: 4 Objekte · 288 Sekunden Video.",
 "pricing.trial.earnsoon":"Ihr persönlicher Zoom-Link folgt per E-Mail — Ihr Monat wird nach dem Training automatisch freigeschaltet.","pricing.trial.trainingTitle":"🎓 Kostenloses persönliches Training — ein Wert von €99","pricing.trial.trainingBtn":"Meinen kostenlosen Termin buchen →",
 "pricing.trial.cta":"Kostenlos starten",
 "pricing.starter.name":"Starter",

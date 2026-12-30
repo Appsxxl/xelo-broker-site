@@ -108,7 +108,7 @@ window.XELO_I18N_NO = {
 "pricing.trial.f7":"James AI-assistent",
 "pricing.trial.f9":"Personlig onboarding med grunnleggeren vår",
 "pricing.trial.f10":"Prøvevideoer har et lite Xelo-vannmerke. Ved oppgradering regenereres omvisningen din uten vannmerke, gratis.",
-"pricing.trial.earnfree":"En Zoom-økt live, én til én. Etterpå låses din første måned opp automatisk: 4 ekstra annonser · 288 sekunder video · uten vannmerke.",
+"pricing.trial.earnfree":"En Zoom-økt live, én til én. Etterpå låses din første måned opp automatisk: 4 ekstra annonser · 288 sekunder video.",
 "pricing.trial.earnsoon":"Din personlige Zoom-lenke følger per e-post — din måned låses opp automatisk etter økten.","pricing.trial.trainingTitle":"🎓 Gratis personlig opplæring — verdt €99","pricing.trial.trainingBtn":"Book min gratis økt →",
 "pricing.trial.cta":"Start gratis",
 "pricing.starter.name":"Starter",

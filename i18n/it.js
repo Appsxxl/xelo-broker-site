@@ -108,7 +108,7 @@ window.XELO_I18N_IT = {
 "pricing.trial.f7":"Assistente IA James",
 "pricing.trial.f9":"Onboarding personale con il nostro fondatore",
 "pricing.trial.f10":"I video di prova portano un piccolo watermark Xelo. Al passaggio al piano a pagamento, il tour viene rigenerato senza watermark, gratis.",
-"pricing.trial.earnfree":"Una sessione Zoom dal vivo, uno a uno. Dopodiché, il tuo primo mese si sblocca automaticamente: 4 annunci extra · 288 secondi di video · senza filigrana.",
+"pricing.trial.earnfree":"Una sessione Zoom dal vivo, uno a uno. Dopodiché, il tuo primo mese si sblocca automaticamente: 4 annunci extra · 288 secondi di video.",
 "pricing.trial.earnsoon":"Il tuo link Zoom personale seguirà via e-mail — il tuo mese si sblocca automaticamente dopo la sessione.","pricing.trial.trainingTitle":"🎓 Formazione personale gratuita — del valore di €99","pricing.trial.trainingBtn":"Prenota la mia sessione gratuita →",
 "pricing.trial.cta":"Inizia gratis",
 "pricing.starter.name":"Starter",
